@@ -1,0 +1,18 @@
+{
+ "id": "v20261213140428",
+ "tema": "Como os semáforos sabem a hora de trocar?",
+ "estilo": "explica3d",
+ "titulo": "O Segredo dos Semáforos",
+ "legenda": "Você sabia que existe um detector de metais gigante embaixo do asfalto das esquinas? É assim que o semáforo sabe que seu carro chegou! Comenta aqui: na sua cidade o semáforo é inteligente ou é só na base da sorte? 👇🚦 #curiosidades #engenharia #tecnologia #transito",
+ "falas": [
+  "Você já parou no sinal vermelho vazio e ele abriu na hora? Como o semáforo sabia da sua presença?",
+  "Olhe bem para o asfalto: aqueles cortes no chão guardam fios que formam uma grande bobina magnética.",
+  "Quando a lataria de aço do carro passa por cima, ela altera o campo elétrico da bobina instantaneamente.",
+  "No topo dos postes, câmeras inteligentes e radares também contam os carros da fila em tempo real.",
+  "Todos esses dados correm por cabos até este armário metálico na calçada, que abriga o computador central.",
+  "O chip analisa o trânsito da avenida e aciona a luz verde exatamente onde tem mais carros esperando!",
+  "Na sua cidade os semáforos trocam rapidinho no sensor ou você fica preso no sinal vermelho fantasma?"
+ ],
+ "criado": "2026-12-13T14:12:35",
+ "status": "previa"
+}
