@@ -1,0 +1,18 @@
+{
+ "id": "v20261213185223",
+ "tema": "Como os caixas de supermercado identificam os produtos?",
+ "estilo": "explica3d",
+ "titulo": "O Segredo do Caixa de Supermercado",
+ "legenda": "É assim que o leitor de código de barras decifra suas compras em milissegundos! Da reflexão da luz ao bipe na tela. Qual você prefere: caixa rápido de autoatendimento ou atendimento tradicional? 🛒👇 #curiosidades #tecnologia #supermercado #ciencia",
+ "falas": [
+  "Você já reparou como o caixa do supermercado descobre seu produto num piscar de olhos?",
+  "O segredo está no código de barras, formado por listras pretas e brancas de espessuras diferentes.",
+  "Embaixo do vidro do leitor, um laser vermelho bate em espelhos giratórios criando uma teia luminosa.",
+  "O truque genial: o preto absorve a luz, mas o espaço branco reflete o laser de volta!",
+  "Um sensor óptico lê essa luz refletida e transforma os pulsos em código binário de computador.",
+  "O sistema busca esse número exato no catálogo e acha na hora o nome e preço.",
+  "Dá o famoso bipe e aparece na tela! Você prefere caixa tradicional ou usar o autoatendimento?"
+ ],
+ "criado": "2026-12-13T19:05:25",
+ "status": "previa"
+}
