@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-16T22:51:28",
+ "quando": "2026-12-16T23:04:56",
  "google": "ok",
  "cloudflare": "ok",
- "instagram": "erro: HTTP 400: Invalid OAuth access token - Cannot parse access token"
+ "instagram": "erro: URL can't contain control characters. '/v21.0/me?fields=user_id,username&access_token=GET /<INSTAGRAM_MEDIA_ID>/insights' (found at least ' ')"
 }
