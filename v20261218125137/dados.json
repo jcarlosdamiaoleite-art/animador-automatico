@@ -1,0 +1,20 @@
+{
+ "id": "v20261218125137",
+ "tema": "Cimo funciona o rádio?",
+ "estilo": "explica3d",
+ "titulo": "Como Funciona o Rádio?",
+ "legenda": "Você sabia que a música no seu rádio viaja na velocidade da luz em ondas invisíveis? 📻 Das vibrações do microfone direto pro seu quarto num piscar de olhos! Você prefere ouvir rádio AM ou FM? Comente aqui embaixo!\n\n#fisica #curiosidades #ciencia #comofunciona",
+ "falas": [
+  "Como uma voz falada num estúdio consegue viajar pelo ar e tocar direto no seu quarto?",
+  "Tudo começa no microfone: sua voz faz uma membrana vibrar, transformando som físico em corrente elétrica variável.",
+  "Só que esse sinal elétrico é fraco e não viaja sozinho pelo ar até longe.",
+  "A estação então gera uma onda portadora de alta frequência, que oscila milhões de vezes por segundo.",
+  "No transmissor, a voz é combinada com essa onda: isso se chama modulação, criando o famoso AM ou FM.",
+  "Uma enorme torre lança essa mistura pelo ar na forma de ondas eletromagnéticas, na velocidade da luz!",
+  "A antena do seu radinho intercepta essa onda invisível e a converte de volta em eletricidade.",
+  "O circuito sintonizador filtra as outras rádios, joga a onda portadora fora e resgata apenas o áudio original.",
+  "Por fim, o alto-falante faz o ar vibrar novamente, entregando a música perfeitamente aos seus ouvidos!"
+ ],
+ "criado": "2026-12-18T12:58:52",
+ "status": "previa"
+}
